@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-CRM, please cite it as below."
+type: software
+title: MuseAi-CRM
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Muse CRM - Signal Desk: a dark, browser-based CRM that turns contacts, pipeline, money, and follow-up work into a reviewable daily signal desk. Plain HTML/CSS/JS, no build step."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-CRM"
+url: "https://museaibot.github.io/MuseAi-CRM/"
+license: MIT
+keywords:
+  - business
+  - contacts
+  - crm
+  - css
+  - html
+  - javascript
+  - muse-ai
+  - museai

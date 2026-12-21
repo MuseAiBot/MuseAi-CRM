@@ -2,7 +2,7 @@
 
 # MuseAi-CRM
 
-![MuseAi-CRM](assets/hero.svg)
+
 > Muse CRM - Signal Desk: a dark, browser-based CRM that turns contacts, pipeline, money, and follow-up work into a reviewable daily signal desk. Plain HTML/CSS/JS, no build step.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
